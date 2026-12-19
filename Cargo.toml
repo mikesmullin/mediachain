@@ -1,0 +1,7 @@
+[workspace]
+members = ["crates/engine", "crates/mediachain"]
+resolver = "3"
+[profile.dev.package.engine]
+opt-level = 2
+[profile.dev.package.glam]
+opt-level = 2

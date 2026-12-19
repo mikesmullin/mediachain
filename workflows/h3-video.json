@@ -1,0 +1,52 @@
+{
+  "plant": {
+    "class_type": "Factory",
+    "inputs": {
+      "paint": "#ef5b31"
+    }
+  },
+  "still": {
+    "class_type": "Render",
+    "inputs": {
+      "model": [
+        "plant",
+        0
+      ]
+    }
+  },
+  "generate": {
+    "class_type": "h3-video",
+    "inputs": {
+      "image": [
+        "start",
+        0
+      ],
+      "seed": 19,
+      "prompt": "A continuous studio shot of a handmade miniature industrial diorama. The main building is perfectly stationary. A little toy replica with two red striped chimneys rides out of the dark doorway on the short conveyor, gliding in a straight line to a gentle stop at the edge of the platform. The camera slowly lowers. The teal roofs, ivory walls, two striped chimneys, black control box and orange railings are rigid painted wood. Soft mechanical clicks and a single bell chime as the little factory stops.",
+      "last": [
+        "still",
+        0
+      ]
+    }
+  },
+  "save": {
+    "class_type": "Save",
+    "inputs": {
+      "source": [
+        "generate",
+        0
+      ],
+      "file": "h3-video.mp4"
+    }
+  },
+  "start": {
+    "class_type": "Render",
+    "inputs": {
+      "model": [
+        "plant",
+        0
+      ],
+      "percent": 6
+    }
+  }
+}

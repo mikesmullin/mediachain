@@ -1,0 +1,20 @@
+{
+  "generate": {
+    "class_type": "ltx",
+    "inputs": {
+      "prompt": "Miniature orange factory in a studio. A conveyor moves as a tiny factory emerges. Gentle machine sounds.",
+      "frames": 73,
+      "seed": 37
+    }
+  },
+  "save": {
+    "class_type": "Save",
+    "inputs": {
+      "source": [
+        "generate",
+        0
+      ],
+      "file": "ltx.mp4"
+    }
+  }
+}

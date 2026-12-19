@@ -1,0 +1,21 @@
+{
+  "generate": {
+    "class_type": "music3",
+    "inputs": {
+      "prompt": "Upbeat acoustic instrumental. Warm plucked strings, soft upright bass, marimba. D major, 112 BPM.",
+      "lyrics": "[Instrumental]",
+      "seed": 713,
+      "seconds": 20
+    }
+  },
+  "save": {
+    "class_type": "Save",
+    "inputs": {
+      "source": [
+        "generate",
+        0
+      ],
+      "file": "music3.wav"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "generate": {
+    "class_type": "drama",
+    "inputs": {
+      "prompt": "The tooling factory tested the change. Now it can rebuild its own parent."
+    }
+  },
+  "save": {
+    "class_type": "Save",
+    "inputs": {
+      "source": [
+        "generate",
+        0
+      ],
+      "file": "drama.wav"
+    }
+  }
+}

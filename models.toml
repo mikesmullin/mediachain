@@ -1,0 +1,331 @@
+[flux]
+repo = "black-forest-labs/flux-3-image-klein"
+revision = "3b767ff9b5261d71645e2ec49d87d298d955238d"
+license = "BFL • gated"
+family = "diffusers"
+folder = "flux"
+vram_mib = 24000
+[flux.files]
+"LICENSE.md" = 19593
+"NOTICE.md" = 330
+"modular_model_index.json" = 2115
+"text_encoder/LICENSE" = 11357
+"text_encoder/README.md" = 7133
+"text_encoder/chat_template.json" = 5502
+"text_encoder/config.json" = 1505
+"text_encoder/generation_config.json" = 269
+"text_encoder/merges.txt" = 1671839
+"text_encoder/model-00001-of-00002.safetensors" = 4967229296
+"text_encoder/model-00002-of-00002.safetensors" = 3908490048
+"text_encoder/model.safetensors.index.json" = 64742
+"text_encoder/preprocessor_config.json" = 390
+"text_encoder/tokenizer.json" = 7032403
+"text_encoder/tokenizer_config.json" = 10868
+"text_encoder/video_preprocessor_config.json" = 385
+"text_encoder/vocab.json" = 2776833
+"transformer/config.json" = 436
+"transformer/diffusion_pytorch_model-00001-of-00002.safetensors" = 9907529352
+"transformer/diffusion_pytorch_model-00002-of-00002.safetensors" = 1189878064
+"transformer/diffusion_pytorch_model.safetensors.index.json" = 37951
+"vae/config.json" = 808
+"vae/diffusion_pytorch_model.safetensors" = 336213556
+
+[ideogram]
+repo = "ideogram-ai/Ideogram-4.6-dev-fp8"
+revision = "ba43c51b4e8d93cf5f191205be0aa7b4a4dd4e72"
+license = "non-commercial • gated"
+family = "diffusers"
+folder = "ideogram"
+vram_mib = 24000
+[ideogram.files]
+"model_index.json" = 419
+"model_licenses/LICENSE-IDEOGRAM-4-6-NON-COMMERCIAL" = 20598
+"scheduler/scheduler_config.json" = 487
+"text_encoder/config.json" = 1571
+"text_encoder/model-00001-of-00002.safetensors" = 4964158768
+"text_encoder/model-00002-of-00002.safetensors" = 3815117688
+"text_encoder/model.safetensors.index.json" = 97352
+"tokenizer/chat_template.jinja" = 5292
+"tokenizer/tokenizer.json" = 11422650
+"tokenizer/tokenizer_config.json" = 694
+"transformer/config.json" = 391
+"transformer/diffusion_pytorch_model-00001-of-00002.safetensors" = 4946215936
+"transformer/diffusion_pytorch_model-00002-of-00002.safetensors" = 4345982352
+"transformer/diffusion_pytorch_model.safetensors.index.json" = 63466
+"vae/config.json" = 808
+"vae/diffusion_pytorch_model.safetensors" = 168121390
+
+[qwen-image]
+repo = "Qwen/Qwen-Image-2.1"
+revision = "d26bb61231c349cf6b7896fa83353113880e1ba3"
+license = "Qwen research"
+family = "diffusers"
+folder = "qwen-image"
+vram_mib = 20000
+[qwen-image.files]
+"LICENSE" = 7831
+"model_index.json" = 447
+"processor/added_tokens.json" = 707
+"processor/chat_template.jinja" = 5292
+"processor/merges.txt" = 1671853
+"processor/preprocessor_config.json" = 782
+"processor/special_tokens_map.json" = 613
+"processor/tokenizer.json" = 11422654
+"processor/tokenizer_config.json" = 5445
+"processor/video_preprocessor_config.json" = 817
+"processor/vocab.json" = 2776833
+"scheduler/scheduler_config.json" = 485
+"text_encoder/config.json" = 1517
+"text_encoder/generation_config.json" = 213
+"text_encoder/model-00001-of-00004.safetensors" = 4998056552
+"text_encoder/model-00002-of-00004.safetensors" = 4915962464
+"text_encoder/model-00003-of-00004.safetensors" = 4915962496
+"text_encoder/model-00004-of-00004.safetensors" = 2704357976
+"text_encoder/model.safetensors.index.json" = 67795
+"transformer/config.json" = 370
+"transformer/diffusion_pytorch_model-00001-of-00002.safetensors" = 9968332504
+"transformer/diffusion_pytorch_model-00002-of-00002.safetensors" = 4261951904
+"transformer/diffusion_pytorch_model.safetensors.index.json" = 30283
+"vae/config.json" = 2079
+"vae/diffusion_pytorch_model.safetensors" = 1350989512
+
+[ace]
+repo = "ACE-Music/ACE-Music-V1-Flash"
+revision = "24af681c6be59f85cca8213a898de2e0b854ea04"
+license = "ACE community"
+family = "ace"
+folder = "ace"
+vram_mib = 14000
+[ace.files]
+"LICENSE" = 14145
+"config.json" = 1304
+"decoder/config.json" = 144
+"decoder/weights.safetensors" = 724341928
+"dit/config.json" = 2580
+"dit/tokenizer/merges.txt" = 3353259
+"dit/tokenizer/tokenizer.json" = 12807982
+"dit/tokenizer/tokenizer_config.json" = 16709
+"dit/tokenizer/vocab.json" = 6722759
+"dit/weights.safetensors" = 5875962576
+"drafter/config.json" = 1433
+"drafter/model.safetensors" = 3112621250
+"lm/chat_template.jinja" = 7755
+"lm/config.json" = 2671
+"lm/loop/config.json" = 105
+"lm/loop/weights.safetensors" = 8397032
+"lm/model.safetensors" = 3896914424
+"lm/preprocessor_config.json" = 390
+"lm/processor_config.json" = 1192
+"lm/tokenizer.json" = 26084173
+"lm/tokenizer_config.json" = 1167
+
+[music3]
+repo = "MiniMaxAI/MiniMax-Music3"
+revision = "1b525ccb685ae809f33027c51c351eeb5833cf72"
+license = "MiniMax Music"
+family = "diffusers"
+folder = "music3"
+vram_mib = 23000
+[music3.files]
+"LICENSE" = 7373
+"condition_encoder/config.json" = 292
+"condition_encoder/diffusion_pytorch_model.safetensors" = 100671852
+"language_model/config.json" = 1596
+"language_model/generation_config.json" = 158
+"language_model/model-00001-of-00004.safetensors" = 4910103856
+"language_model/model-00002-of-00004.safetensors" = 4915960352
+"language_model/model-00003-of-00004.safetensors" = 4983068496
+"language_model/model-00004-of-00004.safetensors" = 2359864688
+"language_model/model.safetensors.index.json" = 32914
+"modular_model_index.json" = 2391
+"rvq_depth_decoder/config.json" = 274
+"rvq_depth_decoder/diffusion_pytorch_model.safetensors" = 1292055248
+"scheduler/scheduler_config.json" = 483
+"tokenizer/chat_template.jinja" = 4168
+"tokenizer/tokenizer.json" = 11423801
+"tokenizer/tokenizer_config.json" = 377
+"transformer/config.json" = 294
+"transformer/diffusion_pytorch_model-00001-of-00002.safetensors" = 4959921384
+"transformer/diffusion_pytorch_model-00002-of-00002.safetensors" = 4767750800
+"transformer/diffusion_pytorch_model.safetensors.index.json" = 42679
+"vocoder/config.json" = 251
+"vocoder/diffusion_pytorch_model.safetensors" = 216695272
+
+[drama]
+repo = "fishaudio/drama-3-int4"
+revision = "a6f588691a13b6607cb09f9800556487ab7aa0fe"
+license = "Fish Audio"
+family = "drama"
+folder = "drama"
+vram_mib = 28000
+[drama.files]
+"LICENSE" = 19685
+"chat_template.jinja" = 7756
+"codec.pth" = 1871099728
+"config.json" = 6019
+"model-00001-of-00012.safetensors" = 2000535888
+"model-00002-of-00012.safetensors" = 2001314592
+"model-00003-of-00012.safetensors" = 2001489696
+"model-00004-of-00012.safetensors" = 2001332856
+"model-00005-of-00012.safetensors" = 2001385568
+"model-00006-of-00012.safetensors" = 2001201200
+"model-00007-of-00012.safetensors" = 2001466576
+"model-00008-of-00012.safetensors" = 2006184792
+"model-00009-of-00012.safetensors" = 2001368888
+"model-00010-of-00012.safetensors" = 2003610704
+"model-00011-of-00012.safetensors" = 2000926592
+"model-00012-of-00012.safetensors" = 80001416
+"model.safetensors.index.json" = 6643280
+"special_tokens_map.json" = 102779
+"tokenizer.json" = 20791070
+"tokenizer_config.json" = 103580
+
+[ltx]
+repo = "Lightricks/LTX-2.5-Diffusers"
+revision = "6c8059af7e66620e0c6bab3237cd591e2fdf61b7"
+license = "LTX • gated"
+family = "diffusers"
+folder = "ltx"
+vram_mib = 26000
+[ltx.files]
+"audio_vae/config.json" = 505
+"audio_vae/diffusion_pytorch_model.safetensors" = 106507972
+"connectors/config.json" = 817
+"connectors/diffusion_pytorch_model-00001-of-00002.safetensors" = 4999998520
+"connectors/diffusion_pytorch_model-00002-of-00002.safetensors" = 1344490576
+"connectors/diffusion_pytorch_model.safetensors" = 6344489120
+"connectors/diffusion_pytorch_model.safetensors.index.json" = 30629
+"duration_head/config.json" = 251
+"duration_head/diffusion_pytorch_model.safetensors" = 3808466
+"model_index.json" = 971
+"processor/chat_template.jinja" = 18569
+"processor/processor_config.json" = 1689
+"processor/tokenizer.json" = 32169626
+"processor/tokenizer_config.json" = 3729
+"scheduler/scheduler_config.json" = 489
+"text_encoder/config.json" = 4594
+"text_encoder/generation_config.json" = 255
+"text_encoder/model-00001-of-00005.safetensors" = 4961189118
+"text_encoder/model-00002-of-00005.safetensors" = 4966688198
+"text_encoder/model-00003-of-00005.safetensors" = 4884113678
+"text_encoder/model-00004-of-00005.safetensors" = 4986341908
+"text_encoder/model-00005-of-00005.safetensors" = 4121215522
+"text_encoder/model.safetensors.index.json" = 66306
+"tokenizer/chat_template.jinja" = 18683
+"tokenizer/tokenizer.json" = 32169626
+"tokenizer/tokenizer_config.json" = 3735
+"transformer/config.json" = 1440
+"transformer/diffusion_pytorch_model-00001-of-00004.safetensors" = 9932336016
+"transformer/diffusion_pytorch_model-00001-of-00008.safetensors" = 4990503552
+"transformer/diffusion_pytorch_model-00002-of-00004.safetensors" = 9919463480
+"transformer/diffusion_pytorch_model-00002-of-00008.safetensors" = 4944207280
+"transformer/diffusion_pytorch_model-00003-of-00004.safetensors" = 9986144288
+"transformer/diffusion_pytorch_model-00003-of-00008.safetensors" = 4994406312
+"transformer/diffusion_pytorch_model-00004-of-00004.safetensors" = 8138277304
+"transformer/diffusion_pytorch_model-00004-of-00008.safetensors" = 4927612248
+"transformer/diffusion_pytorch_model-00005-of-00008.safetensors" = 4977316000
+"transformer/diffusion_pytorch_model-00006-of-00008.safetensors" = 4994597480
+"transformer/diffusion_pytorch_model-00007-of-00008.safetensors" = 4994098576
+"transformer/diffusion_pytorch_model-00008-of-00008.safetensors" = 3162930056
+"transformer/diffusion_pytorch_model.safetensors.index.json" = 446505
+"vae/config.json" = 1480
+"vae/diffusion_pytorch_model.safetensors" = 1452233194
+"vocoder/config.json" = 1478
+"vocoder/diffusion_pytorch_model.safetensors" = 258305056
+
+[wan]
+repo = "Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers"
+revision = "59e4141466bcb1bf9733eca1bc78be6891c9fbdf"
+license = "Apache-2.0"
+family = "diffusers"
+folder = "wan"
+vram_mib = 24000
+[wan.files]
+"image_encoder/config.json" = 498
+"image_encoder/model.safetensors" = 1261596224
+"image_processor/merges.txt" = 524619
+"image_processor/preprocessor_config.json" = 466
+"image_processor/special_tokens_map.json" = 588
+"image_processor/tokenizer.json" = 3642073
+"image_processor/tokenizer_config.json" = 774
+"image_processor/vocab.json" = 862328
+"model_index.json" = 564
+"modular_model_index.json" = 2167
+"scheduler/scheduler_config.json" = 487
+"text_encoder/config.json" = 806
+"text_encoder/model-00001-of-00003.safetensors" = 4935812536
+"text_encoder/model-00002-of-00003.safetensors" = 4983103192
+"text_encoder/model-00003-of-00003.safetensors" = 1442935480
+"text_encoder/model.safetensors.index.json" = 22512
+"tokenizer/special_tokens_map.json" = 7079
+"tokenizer/spiece.model" = 4548313
+"tokenizer/tokenizer.json" = 16837459
+"tokenizer/tokenizer_config.json" = 61786
+"transformer/config.json" = 457
+"transformer/diffusion_pytorch_model-00001-of-00004.safetensors" = 9874593104
+"transformer/diffusion_pytorch_model-00002-of-00004.safetensors" = 9975379320
+"transformer/diffusion_pytorch_model-00003-of-00004.safetensors" = 9954401600
+"transformer/diffusion_pytorch_model-00004-of-00004.safetensors" = 2985521520
+"transformer/diffusion_pytorch_model.safetensors.index.json" = 119890
+"vae/config.json" = 898
+"vae/diffusion_pytorch_model.safetensors" = 507591892
+
+[h3-image]
+repo = "sfumato-ai/MiniMax-H3-INT4"
+revision = "8d84e5ea06fcb341efb78478c2f5a947452f34d9"
+license = "MiniMax H3 community"
+family = "tela"
+folder = "h3"
+vram_mib = 20000
+[h3-image.files]
+"LICENSE" = 18698
+"NOTICE" = 2206
+"dit/minimax-h3-image-int4.safetensors" = 11778080728
+"licenses/MiniMax-H3-Image-LICENSE.txt" = 18208
+"licenses/MiniMax-H3-LICENSE.txt" = 17604
+"licenses/Qwen3-VL-Apache-2.0.txt" = 11357
+"text_encoders/qwen3vl_32b_minimax_h3_int4.safetensors" = 14725124160
+
+[h3-video]
+repo = "sfumato-ai/MiniMax-H3-INT4"
+revision = "8d84e5ea06fcb341efb78478c2f5a947452f34d9"
+license = "MiniMax H3 community"
+family = "tela"
+folder = "h3"
+vram_mib = 20000
+[h3-video.files]
+"LICENSE" = 18698
+"NOTICE" = 2206
+"dit/minimax-h3-fl2va-int4.safetensors" = 11773627872
+"licenses/MiniMax-H3-Image-LICENSE.txt" = 18208
+"licenses/MiniMax-H3-LICENSE.txt" = 17604
+"licenses/Qwen3-VL-Apache-2.0.txt" = 11357
+"text_encoders/qwen3vl_32b_minimax_h3_int4.safetensors" = 14725124160
+
+[vfx]
+family = "vfx"
+license = "NVIDIA VFX SDK"
+folder = "vfx"
+vram_mib = 3000
+[h3-image-vae]
+repo = "Comfy-Org/MiniMax-H3-Image"
+revision = "bacff39403ac8e4a4cb6e34d5a130455b3da3bf2"
+license = "MiniMax H3 Image"
+family = "tela"
+folder = "h3"
+vram_mib = 0
+[h3-image-vae.files]
+"vae/minimax_h3_image_vae_fp16.safetensors" = 1168505312
+
+[h3-video-vae]
+repo = "Comfy-Org/MiniMax-H3"
+revision = "4b53a35191437de05370da548e59aeabe2a5a09a"
+license = "MiniMax H3"
+family = "tela"
+folder = "h3"
+vram_mib = 0
+[h3-video-vae.files]
+"loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors" = 1956193000
+"vae/minimax_h3_audio_vae_fp32.safetensors" = 605254808
+"vae/minimax_h3_video_vae_int8_convrot.safetensors" = 2811065184
+

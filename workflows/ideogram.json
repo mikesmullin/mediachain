@@ -1,0 +1,21 @@
+{
+  "generate": {
+    "class_type": "ideogram",
+    "inputs": {
+      "prompt": "{\"description\": \"Isometric technical illustration of a tiny teal software factory with two striped chimneys. Its conveyor delivers a miniature copy of the same factory. White background, neat navy ink lines, coral accents.\", \"style\": \"Technical drawing\"}",
+      "width": 1024,
+      "height": 1024,
+      "seed": 47
+    }
+  },
+  "save": {
+    "class_type": "Save",
+    "inputs": {
+      "source": [
+        "generate",
+        0
+      ],
+      "file": "ideogram.png"
+    }
+  }
+}

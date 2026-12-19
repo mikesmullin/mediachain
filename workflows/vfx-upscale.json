@@ -1,0 +1,49 @@
+{
+  "plant": {
+    "class_type": "Factory",
+    "inputs": {
+      "paint": "#ef5b31"
+    }
+  },
+  "still": {
+    "class_type": "Render",
+    "inputs": {
+      "model": [
+        "plant",
+        0
+      ]
+    }
+  },
+  "motion": {
+    "class_type": "Orbit",
+    "inputs": {
+      "model": [
+        "plant",
+        0
+      ],
+      "seconds": 2,
+      "width": 960,
+      "fps": 24
+    }
+  },
+  "generate": {
+    "class_type": "vfx",
+    "inputs": {
+      "video": [
+        "motion",
+        0
+      ],
+      "effect": "upscale"
+    }
+  },
+  "save": {
+    "class_type": "Save",
+    "inputs": {
+      "source": [
+        "generate",
+        0
+      ],
+      "file": "vfx-upscale.mp4"
+    }
+  }
+}

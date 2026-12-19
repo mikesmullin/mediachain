@@ -1,0 +1,11 @@
+/tmp/
+/target/
+/.venvs/
+/outputs/*
+!/outputs/factory-of-factories.png
+!/outputs/factory-preview.png
+!/outputs/factory.glb
+/.mediachain/
+__pycache__/
+
+/.ruff_cache/

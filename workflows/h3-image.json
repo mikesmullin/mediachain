@@ -1,0 +1,21 @@
+{
+  "generate": {
+    "class_type": "h3-image",
+    "inputs": {
+      "prompt": "Isometric technical illustration of a tiny teal software factory with two striped chimneys. Its conveyor delivers a miniature copy of the same factory. White background, neat navy ink lines, coral accents.",
+      "width": 1024,
+      "height": 1024,
+      "seed": 47
+    }
+  },
+  "save": {
+    "class_type": "Save",
+    "inputs": {
+      "source": [
+        "generate",
+        0
+      ],
+      "file": "h3-image.png"
+    }
+  }
+}

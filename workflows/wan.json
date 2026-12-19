@@ -1,0 +1,55 @@
+{
+  "plant": {
+    "class_type": "Factory",
+    "inputs": {
+      "paint": "#ef5b31"
+    }
+  },
+  "still": {
+    "class_type": "Render",
+    "inputs": {
+      "model": [
+        "plant",
+        0
+      ]
+    }
+  },
+  "motion": {
+    "class_type": "Orbit",
+    "inputs": {
+      "model": [
+        "plant",
+        0
+      ],
+      "seconds": 2,
+      "width": 960,
+      "fps": 24
+    }
+  },
+  "generate": {
+    "class_type": "wan",
+    "inputs": {
+      "image": [
+        "still",
+        0
+      ],
+      "driving": [
+        "motion",
+        0
+      ],
+      "prompt": "A toy factory in a miniature studio with teal roofs and orange chimneys, turning gently.",
+      "seed": 227,
+      "frames": 25
+    }
+  },
+  "save": {
+    "class_type": "Save",
+    "inputs": {
+      "source": [
+        "generate",
+        0
+      ],
+      "file": "wan.mp4"
+    }
+  }
+}
